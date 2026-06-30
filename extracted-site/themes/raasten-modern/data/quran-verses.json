@@ -1,0 +1,195 @@
+{
+  "meta": {
+    "name": "Quran Verses",
+    "version": "1.0.0",
+    "description": "Sample verses for search demonstration"
+  },
+  "verses": [
+    {
+      "surah": 1,
+      "basmalah": "بِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ",
+      "verses": [
+        {
+          "verse": 1,
+          "arabic": "الم",
+          "english": "Alif-Lam-Mim",
+          "id": 1
+        },
+        {
+          "verse": 2,
+          "arabic": "طه",
+          "english": "Ta-Ha",
+          "id": 2
+        },
+        {
+          "verse": 3,
+          "arabic": "ز",
+          "english": "Ra",
+          "id": 3
+        }
+      ]
+    },
+    {
+      "surah": 2,
+      "name": "Al-Baqarah",
+      "basmalah": "بِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ",
+      "verses": [
+        {
+          "verse": 1,
+          "arabic": "الٓٓمٓ",
+          "english": "Alif Lam Meem",
+          "id": 2
+        },
+        {
+          "verse": 2,
+          "arabic": "ذَٰلِكَ الْكِتَابُ لَا رَيْبَ ۛ فِيهِ ۛ هُدًى لِّلْمُتَّقِينَ",
+          "english": "This is the Book about which there is no doubt, a guidance for those conscious of Allah.",
+          "id": 3
+        },
+        {
+          "verse": 3,
+          "arabic": "الَّذِينَ يُؤْمِنُونَ بِالْغَيْبِ وَيُقِيمُونَ الصَّلَاةَ وَمِمَّا رَزَقْنَاهُمْ يُنفِقُونَ",
+          "english": "Who believe in the unseen, establish prayer, and spend out of what We have provided for them.",
+          "id": 4
+        },
+        {
+          "verse": 4,
+          "arabic": "وَالَّذِينَ يُؤْمِنُونَ بِمَا أُنزِلَ إِلَيْكَ وَمَا أُنزِلَ مِن قَبْلِكَ وَبِالْآخِرَةِ هُمْ يُوقِنُونَ",
+          "english": "And who believe in what has been revealed to you, [O Muhammad], and what was revealed before you, and of the Hereafter they are certain.",
+          "id": 5
+        },
+        {
+          "verse": 5,
+          "arabic": "أُولَٰئِكَ عَلَىٰ هُدًى مِّن رَّبِّهِمْ ۖ وَأُولَٰئِكَ هُمُ الْمُفْلِحُونَ",
+          "english": "Those are upon [right] guidance from their Lord, and it is those who are the successful.",
+          "id": 6
+        }
+      ]
+    },
+    {
+      "surah": 3,
+      "name": "Ali 'Imran",
+      "basmalah": "بِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ",
+      "verses": [
+        {
+          "verse": 1,
+          "arabic": "الم",
+          "english": "Alif-Lam-Mim",
+          "id": 1
+        },
+        {
+          "verse": 2,
+          "arabic": "اللَّهُ لَا إِلَٰهَ إِلَّا هُوَ الْحَيُّ الْقَيُّومُ",
+          "english": "Allah - there is no deity except Him, the Ever-Living, the Sustainer of existence.",
+          "id": 2
+        },
+        {
+          "verse": 3,
+          "arabic": "نَزَّلَ عَلَيْكَ الْكِتَابَ بِالْحَقِّ مُصَدِّقًا لِّمَا بَيْنَ يَدَيْهِ وَأَنزَلَ التَّوْرَاةَ وَالْإِنجِيلَ",
+          "english": "He has sent down upon you, [O Muhammad], the Book in truth, confirming what was before it. And He sent down the Torah and the Gospel.",
+          "id": 3
+        }
+      ]
+    },
+    {
+      "surah": 6,
+      "name": "Al-An'am",
+      "basmalah": "بِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ",
+      "verses": [
+        {
+          "verse": 1,
+          "arabic": "الْحَمْدُ لِلَّهِ الَّذِي خَلَقَ السَّمَاوَاتِ وَالْأَرْضَ وَجَعَلَ الظُّلُمَاتِ وَالنُّورَ ۖ ثُمَّ الَّذِينَ كَفَرُوا رَبَّهُمْ فِي غَمٍّ مِنْهُ",
+          "english": "Praise be to Allah, who created the heavens and the earth, made the darkness and light.",
+          "id": 1
+        },
+        {
+          "verse": 2,
+          "arabic": "اللَّهُ الَّذِي خَلَقَ السَّمَاوَاتِ وَالْأَرْضَ وَأَنزَلَ مِنَ السَّمَاءِ مَاءً فَأَخْرَجَ بِهِ مِنَ الثَّمَرَاتِ رِزْقًا لَّكُمْ ۖ وَسَخِّرَ الْبَحْرَ لِتَأْكُلُوا مِنْهُ لَحْمًا طَرِيًّا وَاستَخْرَيْتُمْ فِيهِ زِينَةً وَرِزْقًا",
+          "english": "It is Allah who created the heavens and earth, sent down rain from the sky, and brought forth from it fruits for you to eat, and made ships subject to you that they may sail through the sea by His command.",
+          "id": 2
+        }
+      ]
+    },
+    {
+      "surah": 18,
+      "name": "Al-Kahf",
+      "basmalah": "بِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ",
+      "verses": [
+        {
+          "verse": 1,
+          "arabic": "الْحَمْدُ لِلَّهِ الَّذِي أَنزَلَ عَلَىٰ عَبْدِهِ الْكِتَابَ وَلَمْ يَجْعَل لَّهُ عِوَجًا",
+          "english": "Praise be to Allah, who has sent the Scripture to His servant and has not made therein any deviance.",
+          "id": 1
+        },
+        {
+          "verse": 2,
+          "arabic": "قَيِّمًا لِّيُنذِرَ بَأْسًا شَدِيدًا مِّن لَّدُنْهُ وَيُبَشِّرَ الْمُؤْمِنِينَ الَّذِينَ يَعْمَلُونَ الصَّالِحَاتِ أَنَّ لَهُمْ أَجْرًا حَسَنًا",
+          "english": "Which is right and uprightness, to warn of severe punishment from Him and to give good tidings to the believers who do good deeds that they will have a good reward.",
+          "id": 2
+        }
+      ]
+    },
+    {
+      "surah": 36,
+      "name": "Ya-Sin",
+      "basmalah": "بِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ",
+      "verses": [
+        {
+          "verse": 1,
+          "arabic": "يس",
+          "english": "Ya-Sin",
+          "id": 1
+        },
+        {
+          "verse": 2,
+          "arabic": "وَٱلْقُرْءَانِ ٱلْحَكِيمِ",
+          "english": "By the wise Quran.",
+          "id": 2
+        },
+        {
+          "verse": 3,
+          "arabic": "إِنَّكَ لَمِنَ ٱلسِّفَارِ",
+          "english": "Indeed you are from the messengers.",
+          "id": 3
+        },
+        {
+          "verse": 4,
+          "arabic": "فَلْيُنذِرَ مَن كَانَ مِنكُمْ عَرِيظًا",
+          "english": "So let him warn whoever is among you of great importance.",
+          "id": 4
+        }
+      ]
+    },
+    {
+      "surah": 112,
+      "name": "Al-Ikhlas",
+      "basmalah": "بِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ",
+      "verses": [
+        {
+          "verse": 1,
+          "arabic": "قُلْ هُوَ ٱللَّهُ أَحَدٌ",
+          "english": "Say, He is Allah, [who is] One.",
+          "id": 1
+        },
+        {
+          "verse": 2,
+          "arabic": "ٱللَّهُ ٱلصَّمَدُ",
+          "english": "Allah, the Eternal Refuge.",
+          "id": 2
+        },
+        {
+          "verse": 3,
+          "arabic": "لَمْ يَلِدْ وَلَمْ يُولَدْ",
+          "english": "He neither begets nor is born,",
+          "id": 3
+        },
+        {
+          "verse": 4,
+          "arabic": "وَلَمْ يَكُن لَّهُۥ كُفُوًا أَحَدٌ",
+          "english": "Nor is there to Him any equivalent.",
+          "id": 4
+        }
+      ]
+    }
+  ]
+}

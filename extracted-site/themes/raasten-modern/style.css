@@ -1,0 +1,170 @@
+/*
+Theme Name: Raasten Raah Modern
+Author: Hanif
+Description: Modernizing the Islamic Website Raasten Raah with Teal and Gold.
+Version: 1.0
+Text Domain: raasten-modern
+*/
+
+/* Basic RTL Reset */
+body {
+    direction: rtl;
+    text-align: right;
+    font-family: Arial, sans-serif;
+    background-color: #f4f7f6;
+}
+.entry-card {
+    background: #ffffff;
+    max-width: 900px;
+    margin: 50px auto;
+    padding: 40px;
+    border-radius: 12px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.05); /* Modern soft shadow */
+    border-right: 8px solid var(--primary-green); /* Spiritual Green border */
+    position: relative;
+    overflow: hidden;
+}
+
+.entry-card::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    right: 0;
+    width: 100%;
+    height: 5px;
+    background: var(--accent-gold); /* Top gold accent */
+}
+
+.entry-card h1 {
+    color: var(--primary-green);
+    font-size: 2.5rem;
+    margin-bottom: 20px;
+}
+.home-container {
+    max-width: 1200px;
+    margin: 40px auto;
+    padding: 0 20px;
+}
+
+.card-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 25px;
+    margin-bottom: 50px;
+}
+
+.modern-card {
+    background: #fff;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+    border-bottom: 5px solid #006837; /* Teal border */
+    transition: 0.3s;
+}
+
+.modern-card:hover {
+    transform: translateY(-10px);
+    border-bottom-color: #C90; /* Turns Gold on hover */
+}
+
+.modern-card img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+}
+
+.card-text {
+    padding: 20px;
+    text-align: right;
+}
+
+.read-more {
+    display: inline-block;
+    margin-top: 10px;
+    color: #006837;
+    font-weight: bold;
+    text-decoration: none;
+    border-bottom: 2px solid #C90;
+}
+
+.makkah-container {
+    display: flex;
+    gap: 20px;
+    background: #fff;
+    padding: 25px;
+    border-radius: 15px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.08);
+    margin-top: 30px;
+    align-items: flex-start;
+}
+
+.news-ticker {
+    flex: 1;
+    background: #f9fbf9;
+    padding: 15px;
+    border-right: 5px solid #006837;
+    border-radius: 5px;
+}
+
+.holy-image {
+    flex: 2;
+}
+
+.holy-image img {
+    width: 100%;
+    border-radius: 10px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+}
+
+.social-sidebar {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.fb-box a {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-decoration: none;
+    background: #3b5998;
+    color: white;
+    padding: 10px;
+    border-radius: 8px;
+    transition: 0.3s;
+}
+
+.fb-box img {
+    width: 100%;
+    height: auto;
+    border-radius: 4px;
+}
+
+.mini-gallery {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 8px;
+}
+
+.mini-gallery img {
+    width: 100%;
+    height: 60px;
+    object-fit: cover;
+    border-radius: 4px;
+    border: 1px solid #ddd;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.mini-gallery img:hover {
+    border-color: #C90;
+    transform: scale(1.05);
+}
+
+/* Mobile Responsive Fix */
+@media (max-width: 900px) {
+    .makkah-container {
+        flex-direction: column;
+    }
+}

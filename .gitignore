@@ -1,0 +1,24 @@
+# WordPress
+wp-config.php
+wp-content/uploads/
+wp-content/upgrade/
+
+# AI1WM backups
+wp-content/ai1wm-backups/
+app/public/wp-content/ai1wm-backups/
+
+# Logs
+logs/
+*.log
+
+# Dependencies
+vendor/
+node_modules/
+
+# OS / IDE
+.DS_Store
+.vscode/
+.idea/
+
+# Local
+local-site.json
